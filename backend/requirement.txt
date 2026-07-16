@@ -1,0 +1,33 @@
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Data Validation
+pydantic
+pydantic-settings
+
+# Environment Variables
+python-dotenv
+
+# LLM
+openai
+
+# Resume / PDF Parsing
+PyMuPDF
+
+# Frontend
+streamlit
+requests
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# AI / Embeddings
+sentence-transformers
+faiss-cpu
+
+# Utilities
+numpy
+pandas
