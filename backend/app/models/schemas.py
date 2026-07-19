@@ -1,6 +1,11 @@
 from pydantic import BaseModel
 
 
-class ResumeResponse(BaseModel):
-    filename: str
-    extracted_text: str
+class JobProfile(BaseModel):
+    job_title: str
+    required_skills: list[str]
+    preferred_skills: list[str]
+    responsibilities: list[str]
+    experience: str
+    education: str
+    keywords: list[str]

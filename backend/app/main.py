@@ -12,6 +12,13 @@ app.include_router(
     tags=["Resume"]
 )
 
+from app.api.job import router as job_router
+
+app.include_router(
+    job_router,
+    prefix="/job",
+    tags=["Job"]
+)
 
 @app.get("/")
 def root():
