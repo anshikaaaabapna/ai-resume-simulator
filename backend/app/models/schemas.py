@@ -9,3 +9,9 @@ class JobProfile(BaseModel):
     experience: str
     education: str
     keywords: list[str]
+    
+class InterviewQuestion(BaseModel):
+    question: str
+    category: str
+    difficulty: str
+    topic: str
